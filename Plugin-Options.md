@@ -42,6 +42,8 @@ Once Quick Cache has been enabled, **you'll need to log out (and/or clear browse
 
 **To verify that Quick Cache is working**, navigate your site like a normal visitor would. Right-click on any page (choose View Source), then scroll to the very bottom of the document. At the bottom, you'll find comments that show Quick Cache stats and information. You should also notice that page-to-page navigation is **lightning fast** now that Quick Cache is running; and it gets faster over time!
 
+![db-screenshot](https://f.cloud.github.com/assets/53005/2092872/19b95684-8eb1-11e3-8308-aeb17b7e9417.png)
+
 **Configuration Options:**
 
 - Yes, enable notes in the source code so I can see it's working (recommended).
@@ -68,6 +70,8 @@ Clearing the Cache
 
 ### Clearing the Cache (Manually)
 
+![cc-screenshot](https://f.cloud.github.com/assets/53005/2092873/19c51172-8eb1-11e3-946a-fbaee8ffe9ea.png)
+
 Once Quick Cache is enabled, you will find this new option in your WordPress Admin Bar (see screenshot on right). Clicking this button will clear the cache and you can start fresh at anytime (e.g. you can do this manually; and as often as you wish).
 
 Depending on the structure of your site, there could be many reasons to clear the cache. However, the most common reasons are related to Post/Page edits or deletions, Category/Tag edits or deletions, and Theme changes. Quick Cache handles most scenarios all by itself. However, many site owners like to clear the cache manually; for a variety of reasons (just to force a refresh).
@@ -93,6 +97,8 @@ If you have other custom routines you'd like to process when the cache is cleare
 **Example:**`<?php apc_clear_cache(); echo '<p>Also cleared APC cache.</p>'; ?>`
 
 ### Purging the Cache (Automatically)
+
+![ap-screenshot](https://f.cloud.github.com/assets/53005/2092874/19cd1d04-8eb1-11e3-9f4b-3a12f234ecb1.png)
 
 This is built into the Quick Cache plugin; e.g. this functionality is "always on". If you edit a Post/Page (or delete one), Quick Cache will automatically purge the cache file(s) associated with that content. This way a new updated version of the cache will be created automatically the next time this content is accessed. Simple updates like this occur each time you make changes in the Dashboard, and Quick Cache will notify you of these as they occur. Quick Cache monitors changes to Posts (of any kind, including Pages), Categories, Tags, Links, Themes (even Users); and more. Notifications in the Dashboard regarding these detections can be enabled/disabled below.
 
