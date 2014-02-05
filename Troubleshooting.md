@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 
 - [Nginx](#wiki-nginx)
 - [Mobile Themes](#wiki-mobile-themes)
