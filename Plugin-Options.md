@@ -4,6 +4,24 @@ The following options can be found within Quick Cache by visiting **Dashboard â†
 
 **NOTE:** Some of these options are only available in the [Pro](http://www.websharks-inc.com/product/quick-cache/) version of the software.
 
+### Table of Contents
+
+- [Enable/Disable](#wiki-enabledisable)
+- [Deactivation Safeguards](#wiki-deactivation-safeguards)
+- [Clearing the Cache](#wiki-clearing-the-cache)
+- [Directory / Expiration Time](#wiki-directory--expiration-time)
+- [Client-Side Cache](#wiki-client-side-cache)
+- [Logged-In Users](#wiki-logged-in-users)
+- [GET Requests](#wiki-get-requests)
+- [RSS, RDF, and Atom Feeds](#wiki-rss-rdf-and-atom-feeds)
+- [URI Exclusion Patterns](#wiki-uri-exclusion-patterns)
+- [HTTP Referrer Exclusion Patterns](#wiki-http-referrer-exclusion-patterns)
+- [User-Agent Exclusion Patterns](#wiki-user-agent-exclusion-patterns)
+- [GZIP Compression](#wiki-gzip-compression)
+- [MD5 Version Salt](#wiki-md5-version-salt)
+- [Theme/Plugin Developers](#wiki-themeplugin-developers)
+- [Import/Export Options](#wiki-importexport-options)
+
 ---
 
 Enable/Disable
