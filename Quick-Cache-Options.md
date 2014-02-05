@@ -1,4 +1,8 @@
-The following options can be found within Quick Cache Pro by visiting **Dashboard → Quick Cache → Plugin Options**. 
+![quick-cache-options-header](https://f.cloud.github.com/assets/53005/2091855/8d740fe0-8ea4-11e3-8bf8-d8d5e51a5832.png)
+
+The following options can be found within Quick Cache by visiting **Dashboard → Quick Cache → Plugin Options**. 
+
+**NOTE:** Some of these options are only available in the [Pro](http://www.websharks-inc.com/product/quick-cache/) version of the software.
 
 ---
 
@@ -25,6 +29,8 @@ Once Quick Cache has been enabled, **you'll need to log out (and/or clear browse
 - Yes, enable notes in the source code so I can see it's working (recommended).
 - No, I don't want my source code to contain any of these notes.
 
+![enable-disable](https://f.cloud.github.com/assets/53005/2092099/9e6667f0-8ea7-11e3-81e2-ec01127a550f.png)
+
 Deactivation Safeguards
 -----------------------
 
@@ -36,6 +42,8 @@ Deactivation Safeguards
 
 - If I deactivate Quick Cache please safeguard my options and the cache (recommended).
 - Yes, uninstall (completely erase) Quick Cache on deactivation.
+
+![deactivation-safeguards](https://f.cloud.github.com/assets/53005/2092095/9e4bfca8-8ea7-11e3-9cb4-4f06e115982f.png)
 
 Clearing the Cache
 ------------------
@@ -93,6 +101,8 @@ On many sites, the Posts Page (aka: the Blog Page) offers an archive view of all
 - Yes, if any single Post/Page is purged/reset; also purge the "Posts Page".
 - No, I don't use a separate Posts Page; e.g. my Home Page IS my Posts Page.
 
+![clearing-the-cache](https://f.cloud.github.com/assets/53005/2092096/9e5eb794-8ea7-11e3-8e40-72a84fd590b6.png)
+
 Directory / Expiration Time
 ---------------------------
 
@@ -116,6 +126,8 @@ All of that being said, you could set this to just `60 seconds` and you would st
 
 **Note:** Quick Cache will never serve a cache file that is older than what you specify here (even if one exists in your cache directory; stale cache files are never used). In addition, a WP Cron job will automatically cleanup your cache directory (once daily); purging expired cache files periodically. This prevents a HUGE cache from building up over time, creating a potential storage issue.
 
+![directory-expiration-time](https://f.cloud.github.com/assets/53005/2092098/9e657e26-8ea7-11e3-9586-29d9fe971544.png)
+
 Client-Side Cache
 -----------------
 
@@ -138,6 +150,8 @@ All of that being said, if all you care about is blazing fast speed and users do
 
 **Advanced Tip:** if you have this set to `No`, but you DO want to allow a few special URLs to be cached by the browser; you can add this parameter to your URL `?qcABC=1`. This tells Quick Cache that it's OK for the browser to cache that particular URL. In other words, the `qcABC=1` parameter tells Quick Cache NOT to send no-cache headers to the browser.
 
+![client-site-cache](https://f.cloud.github.com/assets/53005/2092097/9e63c1a8-8ea7-11e3-8860-9844e4181239.png)
+
 Logged-In Users
 ---------------
 
@@ -157,6 +171,8 @@ This should almost ALWAYS be set to `No`. Most sites will NOT want to cache cont
 
 **Note:** This setting includes some users who AREN'T actually logged into the system, but who HAVE authored comments recently. Quick Cache includes comment authors as part of it's logged-in user check. This way comment authors will be able to see updates to the comment thread immediately; and, so that any dynamically-generated messages displayed by your theme will work as intended. In short, Quick Cache thinks of a comment author as a logged-in user, even though technically they are not. ~ Users who gain access to password-protected Posts/Pages are also included.
 
+![logged-in-users](https://f.cloud.github.com/assets/53005/2092101/9e67f7c8-8ea7-11e3-9a91-206878e02616.png)
+
 GET Requests
 ------------
 
@@ -173,6 +189,8 @@ This should almost ALWAYS be set to `No`. UNLESS, you're using unfriendly Permal
 
 **Advanced Tip:** If you are NOT caching GET requests (recommended), but you DO want to allow some special URLs that include query string parameters to be cached; you can add this special parameter to any URL `?qcAC=1`. This tells Quick Cache that it's OK to cache that particular URL, even though it contains query string arguments.
 
+![get-requests](https://f.cloud.github.com/assets/53005/2092100/9e6672d6-8ea7-11e3-854f-89ca6aac46ad.png)
+
 RSS, RDF, and Atom Feeds
 ------------------------
 
@@ -186,6 +204,8 @@ This should almost ALWAYS be set to `No`. UNLESS, you're sure that you want to c
 - Yes, I would like to cache feed URLs.
 
 **Note:** This option affects all feeds served by WordPress, including the site feed, the site comment feed, post-specific comment feeds, author feeds, search feeds, and category and tag feeds. See also: WordPress Feeds.
+
+![rss-rdf-and-atom-feeds](https://f.cloud.github.com/assets/53005/2092102/9e6f3768-8ea7-11e3-83da-5c2954f96860.png)
 
 URI Exclusion Patterns
 ----------------------
@@ -202,6 +222,8 @@ Sometimes there are certain cases where a particular file, or a particular group
 
 **Note:** please remember that your entries here should be formatted as a line-delimited list; e.g. one exclusion pattern per line.
 
+![uri-exclusion-patterns](https://f.cloud.github.com/assets/53005/2092103/9e700198-8ea7-11e3-9ee9-903f837dcf20.png)
+
 HTTP Referrer Exclusion Patterns
 --------------------------------
 
@@ -212,6 +234,8 @@ Sometimes there are special cases where a particular referring URL (or referring
 **Tip:** let's use this example URL: `http://www.referring-domain.com/search/?q=search+terms`. To exclude this referring URL, you could put this line into the field above: `www.referring-domain.com`. Or, you could also just put in a small fragment, like: `/search/` or `q=*`; and that would exclude any referrer containing that word fragment.
 
 **Note:** please remember that your entries here should be formatted as a line-delimited list; e.g. one exclusion pattern per line.
+
+![http-referrer-exclusion-patterns](https://f.cloud.github.com/assets/53005/2092105/9e7046a8-8ea7-11e3-99b3-29e07406ea20.png)
 
 User-Agent Exclusion Patterns
 -----------------------------
@@ -227,6 +251,8 @@ w3c_validator
 **Tip:** if you wanted to exclude iPhones put this line into the field above: `iPhone;*AppleWebKit`. Or, you could also just put in a small fragment, like: `iphone`; and that would exclude any user-agent containing that word fragment. Note, this is just an example. With a default installation of Quick Cache, there is no compelling reason to exclude iOS devices (or any mobile device for that matter).
 
 **Note:** please remember that your entries here should be formatted as a line-delimited list; e.g. one exclusion pattern per line.
+
+![user-agent-exclusion-patterns](https://f.cloud.github.com/assets/53005/2092109/9e7a0e90-8ea7-11e3-8d7a-2ed7fbc9399d.png)
 
 GZIP Compression
 ----------------
@@ -250,6 +276,8 @@ If you want to enable GZIP, create an `.htaccess` file in your WordPressÂ® ins
     </IfModule>
 **Or**, if your server is missing `mod_deflate`/`mod_filter`; open your **php.ini** file and add this line: `zlib.output_compression = on`
 
+![gzip-compression](https://f.cloud.github.com/assets/53005/2092104/9e700fda-8ea7-11e3-8e6a-5d171d0b1944.png)
+
 MD5 Version Salt
 ----------------
 
@@ -271,6 +299,8 @@ Super Globals work here; `$GLOBALS['table_prefix']` is a popular one. Or, perhap
 
 **Important:** your Version Salt is scanned for PHP syntax errors via `phpCodeChecker.com`. If errors are found, you'll receive a notice in the Dashboard.
 
+![md5-version-salt](https://f.cloud.github.com/assets/53005/2092107/9e71d39c-8ea7-11e3-9ec0-12ca72c96d46.png)
+
 Theme/Plugin Developers
 -----------------------
 
@@ -284,6 +314,8 @@ Theme/plugin developers can take advantage of the Quick Cache plugin architectur
 
 **Why does Quick Cache have it's own plugin architecture?** WordPress loads the `advanced-cache.php` drop-in file (for caching purposes) very early-on; before any other plugins or a theme. For this reason, Quick Cache implements it's own watered-down version of functions like `add_action()`, `do_action()`, `add_filter()`, `apply_filters()`.
 
+![theme-plugin-developers](https://f.cloud.github.com/assets/53005/2092108/9e792e1c-8ea7-11e3-971d-283ba24dd41f.png)
+
 Import/Export Options
 ---------------------
 
@@ -294,3 +326,5 @@ Upload your `quick_cache-options.json` file and click "Save All Changes" below. 
 ### Export Existing Options from this Quick Cache Installation?
 
 Download your existing options and import them all into another Quick Cache installation; saves time on future installs.
+
+![import-export-options](https://f.cloud.github.com/assets/53005/2092106/9e710f52-8ea7-11e3-8702-3819313cf86c.png)
