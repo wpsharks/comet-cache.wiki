@@ -1,9 +1,16 @@
 ### Table of Contents
 
+- [List of Incompatible Plugins](#list-of-incompatible-plugins)
 - [Nginx](#wiki-nginx)
 - [Mobile Themes](#wiki-mobile-themes)
 
 ---
+
+## List of Incompatible Plugins
+
+If you're having issues running Quick Cache, a great first step is to verify that you're not running any of these plugins, which have been known to cause problems:
+
+- **Force Gzip** - Force Gzip uses `ob_gzhandler()`, which Quick Cache is not compatible with.
 
 ## Nginx
 
