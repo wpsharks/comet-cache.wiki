@@ -2,7 +2,7 @@
 
 The following options can be found within Quick Cache by visiting **Dashboard → Quick Cache → Plugin Options**. 
 
-**NOTE:** Some of these options are only available in the [Pro](http://www.websharks-inc.com/product/quick-cache/) version of the software.
+**NOTE:** Some of these options are only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).
 
 ### Table of Contents
 
