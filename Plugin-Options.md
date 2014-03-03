@@ -334,7 +334,7 @@ Theme/Plugin Developers
 
 ### Writing "Advanced Cache" Plugins Specifically for Quick Cache
 
-Theme/plugin developers can take advantage of the Quick Cache plugin architecture by creating PHP files inside this special directory: `/wp-content/ac-plugins/`. There is an example plugin file @ GitHub (please review it carefully and ask questions). If you develop a plugin for Quick Cache, please share it with the community by publishing it in the plugins respository at WordPress.org.
+Theme/plugin developers can take advantage of the Quick Cache plugin architecture by creating PHP files inside this special directory: `/wp-content/ac-plugins/`. There is an [example plugin file @ GitHub](https://github.com/WebSharks/Quick-Cache/blob/000000-dev/quick-cache/includes/ac-plugin.example.php) (please review it carefully and ask questions). If you develop a plugin for Quick Cache, please share it with the community by publishing it in the plugins respository at WordPress.org.
 
 **Why does Quick Cache have it's own plugin architecture?** WordPress loads the `advanced-cache.php` drop-in file (for caching purposes) very early-on; before any other plugins or a theme. For this reason, Quick Cache implements it's own watered-down version of functions like `add_action()`, `do_action()`, `add_filter()`, `apply_filters()`.
 
