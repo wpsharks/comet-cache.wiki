@@ -10,7 +10,8 @@
 
 If you're having issues running Quick Cache, a great first step is to verify that you're not running any of these plugins, which have been known to cause problems:
 
-- **Force Gzip** - Force Gzip uses `ob_gzhandler()`, which Quick Cache is not compatible with.
+- **Force Gzip** - Force Gzip uses `ob_gzhandler()`, which Quick Cache is not compatible with. Quick Cache is not compatible with output buffers that attempt to pre-compress HTML output.
+- **CSS-JS-Booster** - CSS-JS-Booster uses `ob_gzhandler()`, which Quick Cache is not compatible with. Quick Cache is not compatible with output buffers that attempt to pre-compress HTML output.
 
 ## Nginx
 
