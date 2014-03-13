@@ -2,25 +2,25 @@
 
 The following options can be found within Quick Cache by visiting **Dashboard → Quick Cache → Plugin Options**. 
 
-**NOTE:** Some of these options are only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).
-
 ### Table of Contents
 
 - [Enable/Disable](#wiki-enabledisable)
 - [Deactivation Safeguards](#wiki-deactivation-safeguards)
-- [Clearing the Cache](#wiki-clearing-the-cache)
+- [Clearing the Cache](#wiki-clearing-the-cache)* 
 - [Directory / Expiration Time](#wiki-directory--expiration-time)
 - [Client-Side Cache](#wiki-client-side-cache)
-- [Logged-In Users](#wiki-logged-in-users)
+- [Logged-In Users](#wiki-logged-in-users)*
 - [GET Requests](#wiki-get-requests)
 - [RSS, RDF, and Atom Feeds](#wiki-rss-rdf-and-atom-feeds)
-- [URI Exclusion Patterns](#wiki-uri-exclusion-patterns)
-- [HTTP Referrer Exclusion Patterns](#wiki-http-referrer-exclusion-patterns)
-- [User-Agent Exclusion Patterns](#wiki-user-agent-exclusion-patterns)
+- [URI Exclusion Patterns](#wiki-uri-exclusion-patterns)*
+- [HTTP Referrer Exclusion Patterns](#wiki-http-referrer-exclusion-patterns)*
+- [User-Agent Exclusion Patterns](#wiki-user-agent-exclusion-patterns)*
 - [GZIP Compression](#wiki-gzip-compression)
-- [MD5 Version Salt](#wiki-md5-version-salt)
+- [MD5 Version Salt](#wiki-md5-version-salt)*
 - [Theme/Plugin Developers](#wiki-themeplugin-developers)
-- [Import/Export Options](#wiki-importexport-options)
+- [Import/Export Options](#wiki-importexport-options)*
+
+** These options are only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).
 
 ---
 
@@ -67,6 +67,8 @@ Deactivation Safeguards
 
 Clearing the Cache
 ------------------
+
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
 
 ### Clearing the Cache (Manually)
 
@@ -179,6 +181,8 @@ All of that being said, if all you care about is blazing fast speed and users do
 Logged-In Users
 ---------------
 
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
+
 ### Caching Enabled for Logged-In Users & Comment Authors?
 
 This should almost ALWAYS be set to `No`. Most sites will NOT want to cache content generated while a user is logged-in. Doing so could result in a cache of dynamic content generated specifically for a particular user, where the content being cached may contain details that pertain only to the user that was logged-in when the cache was generated. Imagine visiting a website that says you're logged-in as Billy Bob (but you're not Billy Bob; NOT good). In short, do NOT turn this on unless you know what you're doing.
@@ -234,6 +238,8 @@ This should almost ALWAYS be set to `No`. UNLESS, you're sure that you want to c
 URI Exclusion Patterns
 ----------------------
 
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
+
 ### Don't Cache These Special URI Exclusion Patterns?
 
 Sometimes there are certain cases where a particular file, or a particular group of files, should never be cached. This is where you will enter those if you need to (one per line). Searches are performed against the `REQUEST_URI`; i.e. `/path/?query` (case sensitive). So, don't put in full URLs here, just word fragments found in the file path (or query string) is all you need, excluding the http:// and domain name. A wildcard `*` character can also be used when necessary; e.g. `/category/abc-followed-by-*`; (where `*` = anything, 0 or more characters in length).
@@ -251,6 +257,8 @@ Sometimes there are certain cases where a particular file, or a particular group
 HTTP Referrer Exclusion Patterns
 --------------------------------
 
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
+
 ### Don't Cache These Special HTTP Referrer Exclusion Patterns?
 
 Sometimes there are special cases where a particular referring URL (or referring domain) that sends you traffic; or even a particular group of referring URLs or domains that send you traffic; should result in a page being loaded on your site that is NOT from the cache (and that resulting page should never be cached). This is where you will enter those if you need to (one per line). Searches are performed against the `HTTP_REFERER` (case sensitive). A wildcard `*` character can also be used when necessary; e.g. `*.domain.com`; (where `*` = anything, 0 or more characters in length).
@@ -263,6 +271,8 @@ Sometimes there are special cases where a particular referring URL (or referring
 
 User-Agent Exclusion Patterns
 -----------------------------
+
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
 
 ### Don't Cache These Special User-Agent Exclusion Patterns?
 
@@ -305,6 +315,8 @@ If you want to enable GZIP, create an `.htaccess` file in your WordPressÂ® ins
 MD5 Version Salt
 ----------------
 
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
+
 ###  GEEK ALERT This is for VERY advanced users only...
 
 Quick Cache stores its cache files using an md5() hash of the PROTOCOL://HOST/URI that it's caching. If you want to build these hash strings out of something more than this, you can add a Salt to the mix. So, instead of just `md5($_SERVER['HTTPS'].$_SERVER['HTTP_HOST'].$_SERVER['REQUEST_URI'])`, you might prefer something like `md5((string)@$_COOKIE['my_cookie'].$_SERVER['HTTPS'].$_SERVER['HTTP_HOST'].$_SERVER['REQUEST_URI'])`; where the Version Salt is `(string)@$_COOKIE['my_cookie']`.
@@ -342,6 +354,8 @@ Theme/plugin developers can take advantage of the Quick Cache plugin architectur
 
 Import/Export Options
 ---------------------
+
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
 
 ### Import Options from Another Quick Cache Installation?
 
