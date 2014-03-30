@@ -1,6 +1,7 @@
 ### Table of Contents
 
 - [List of Incompatible Plugins](#list-of-incompatible-plugins)
+- [CloudFlare](#wiki-cloudflare)
 - [Nginx](#wiki-nginx)
 - [Mobile Themes](#wiki-mobile-themes)
 
