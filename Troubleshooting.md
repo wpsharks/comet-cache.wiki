@@ -13,6 +13,18 @@ If you're having issues running Quick Cache, a great first step is to verify tha
 - **Force Gzip** - Force Gzip uses `ob_gzhandler()`, which Quick Cache is not compatible with. Quick Cache is not compatible with output buffers that attempt to pre-compress HTML output.
 - **CSS-JS-Booster** - CSS-JS-Booster uses `ob_gzhandler()`, which Quick Cache is not compatible with. Quick Cache is not compatible with output buffers that attempt to pre-compress HTML output.
 
+## CloudFlare
+
+If you're using CloudFlare with Quick Cache, keep in mind that if you have Auto Minify (HTML) turned on in CloudFlare, all of the HTML comments will be stripped from your content. The Quick Cache notes that get added to the HTML to tell you that Quick Cache is working properly (see *Dashboard -> Quick Cache -> Enable/Disable -> How Can I Tell Quick Cache is Working?*) are written to the HTML as HTML comments, so CloudFlare will strip those as well.
+
+This might make it seem like Quick Cache isn't running when in fact it is. 
+
+To see if Quick Cache is running properly, you can [temporarily put CloudFlare into Development Mode](https://support.cloudflare.com/hc/en-us/articles/200168246-What-does-CloudFlare-Development-mode-mean-), which disables this Auto Minify functionality and allows you to see the Quick Cache notes in the HTML.
+
+With CloudFlare's Auto Minify (HTML) turned on, you might also see 4 blank lines at the very bottom of your source code where you'd expect to find the Quick Cache notes:
+
+![screen shot 2014-03-30 at 7 52 11 pm](https://cloud.githubusercontent.com/assets/53005/2562898/a9c23096-b866-11e3-8615-0125ce9a201e.png)
+
 ## Nginx
 
 Quick Cache and Quick Cache Pro both support the Nginx web server. If you're having issues, here are a few things to try:
