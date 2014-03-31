@@ -21,4 +21,6 @@ There are a number of reasons why Quick Cache might clear the entire cache direc
 
 Quick Cache automatically clears the cache when these events take place because not doing so would likely yield unexpected results. For example, if you modified your navigation menu and Quick Cache didn't clear the entire cache, visitors would be served cache files that included the old menu. Or if you changed your WordPress theme and didn't clear the cache, the old cache files would include the markup for the old theme. And so on.
 
+### How can I prevent the cache from being cleared automatically?
+
 There is [a feature request](https://github.com/WebSharks/Quick-Cache/issues/23) currently open for a new option that would allow disabling the automatic clearing of the cache. If you'd like to see that option added to Quick Cache, I recommend posting a comment on the feature request. (Posting a comment there will also ensure that you receive updates when that feature is added and released.)
