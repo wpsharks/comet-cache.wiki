@@ -1,6 +1,8 @@
 ## Table of Contents
 
-### Why is my cache directory empty?
+[Why is my cache directory empty?](https://github.com/WebSharks/Quick-Cache/wiki/Frequently-Asked-Questions#why-is-my-cache-directory-empty)
+
+## Why is my cache directory empty?
 
 If your cache directory is empty, it could mean that Quick Cache isn't enabled (see *Dashboard -> Quick Cache -> Enable/Disable*) or that there is an error occurring behind the scenes that is preventing Quick Cache from operating normally.
 
