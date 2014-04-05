@@ -13,6 +13,7 @@ If you're having issues running Quick Cache, a great first step is to verify tha
 
 - **Force Gzip** - Force Gzip uses `ob_gzhandler()`, which Quick Cache is not compatible with. Quick Cache is not compatible with output buffers that attempt to pre-compress HTML output.
 - **CSS-JS-Booster** - CSS-JS-Booster uses `ob_gzhandler()`, which Quick Cache is not compatible with. Quick Cache is not compatible with output buffers that attempt to pre-compress HTML output.
+- **Mobble** - Mobble provides conditional functions for detecting a variety of mobile devices & tablets. However, since Quick Cache generates caches using PHP Output Buffering, once a cache is generates no PHP functions on that page will be evaluated until the cache is regenerated. If you must use Mobble, you can [exclude mobile User-Agents from being cached by Quick Cache](https://github.com/WebSharks/Quick-Cache/issues/72#issuecomment-35168475).
 
 ## CloudFlare
 
