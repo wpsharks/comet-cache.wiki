@@ -28,3 +28,9 @@ wp-content/cache/quick-cache/cache/http/example-com/2014/05/sample-post.html
 ```
 
 Quick Cache then loads and displays that cache file to each new visitor.
+
+---
+
+### Further Reading
+
+- [Logged-In User Caching](https://github.com/WebSharks/Quick-Cache/wiki/Logged-In-User-Caching)
