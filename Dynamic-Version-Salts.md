@@ -20,9 +20,19 @@ cache/http/example-com/2014/05/sample-post.v/iPhones.html
 
 You can see here that a subdirectory is created by appending `.v` to the last part of the permalink. Inside that subdirectory, we store the cache file generated for version salt (in this case, the cache file for our visitors using an iPhone: `iPhones.html`). This works the same way as [Logged-In User Caching](https://github.com/WebSharks/Quick-Cache/wiki/Logged-In-User-Caching).
 
+If our Version Salt was something more dynamic, such as the value of `$_COOKIE['my_cookie']` (see below), then each version of the cache for a given page would be stored inside the `[permalink].v` subdirectory:
+
+```
+cache/http/example-com/2014/05/sample-post.v/fad971e7f6b13790c4e63170f474c24c.html
+cache/http/example-com/2014/05/sample-post.v/9f630ce8001d6de06a226826cdc966ac.html
+cache/http/example-com/2014/05/sample-post.v/9507b452aa108be81692e68f800b8f08.html
+```
+
+(This example assumes the contents of `$_COOKIE['my_cookie']` is an MD5.)
+
 ## Using PHP to generate the version salt
 
-The above example requires detecting if the visitor is using an iPhone to visit your site. To do that, the following PHP ternary expression could be placed inside the Version Salt field (*Dashboard → Quick Cache → Plugin Options → Dynamic Version Salt*):
+The above iPhone User-Agent string example would require detecting if the visitor is using an iPhone to visit your site. To do that, the following PHP ternary expression could be placed inside the Version Salt field (*Dashboard → Quick Cache → Plugin Options → Dynamic Version Salt*):
 
 ```php
 ((preg_match('/iPhone/i', $_SERVER['HTTP_USER_AGENT'])) ? 'iPhones' : '')
