@@ -4,7 +4,9 @@ Quick Cache stores its cache files for each page of your site based on the `PROT
 
 ## What is a 'Version Salt'?
 
-A *Version Salt* allows you to maintain a separate version of your cache files. For example, if you wanted to maintain a separate cache file for visitors who came to your site with an iPhone, you could detect the User-Agent String using the PHP `$_SERVER['HTTP_USER_AGENT']` superglobal and tell Quick Cache to create a separate version of the cache specifically for iPhone users.
+A *Version Salt* gives you the ability to dynamically create multiple variations of the cache, and those dynamic variations will be served on subsequent visits; e.g. if a visitor has this cookie (of a certain value) they will see pages which were cached with this version (i.e. w/ this Version Salt). A Version Salt could be anything.
+
+For example, if you wanted to maintain a separate cache file for visitors who came to your site with an iPhone, you could detect the User-Agent String using the PHP `$_SERVER['HTTP_USER_AGENT']` superglobal and tell Quick Cache to create a separate version of the cache specifically for iPhone users.
 
 Let's say you have the following cache file served to regular users for a post called "Sample Post":
 
