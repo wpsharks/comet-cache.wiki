@@ -34,3 +34,4 @@ Quick Cache then loads and displays that cache file to each new visitor.
 ### Further Reading
 
 - [Logged-In User Caching](https://github.com/WebSharks/Quick-Cache/wiki/Logged-In-User-Caching)
+- [Dynamic Version Salts](https://github.com/WebSharks/Quick-Cache/wiki/Dynamic-Version-Salts)
