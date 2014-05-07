@@ -44,7 +44,7 @@ Notice that Quick Cache detects the presence of a Version Salt, and automaticall
 
 ----
 
-## Using Environment Variables as a Version Salt
+## Environment Variables as a Version Salt
 
 Instead of creating a Version Salt based on a cookie, we could base it on the [User-Agent](http://en.wikipedia.org/wiki/User_agent) that a visitor uses to access the site (i.e. the device they are using). If you wanted to maintain a separate cache file for visitors who came to your site with an iPhone, you could detect the User-Agent string using the [PHP Environment Variable](http://www.php.net/manual/en/reserved.variables.server.php) `$_SERVER['HTTP_USER_AGENT']`. We can tell Quick Cache to create a separate version of the cache specifically for iPhone users.
 
