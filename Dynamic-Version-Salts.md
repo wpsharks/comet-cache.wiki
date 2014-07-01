@@ -83,3 +83,25 @@ Here is an [example plugin file](https://github.com/WebSharks/Quick-Cache/blob/0
 #### Theme/Plugin Developers Integrating w/ Quick Cache
 
 If you are a theme or plugin developer that would like to create a dynamic Version Salt that works with your application, please go by the [example plugin file](https://github.com/WebSharks/Quick-Cache/blob/000000-dev/quick-cache/includes/ac-plugin.example.php). Advanced Cache Plugins (aka: *ac-plugins* — shorter) are the recommended way to integrate your theme/plugin with Quick Cache; i.e. when you need to construct cache variations for one reason or another. Feel free to ask questions [here](https://github.com/WebSharks/Quick-Cache/issues) as you work through your integration.
+
+## Why am I getting PHP Notices related to my Version Salt?
+
+A version salt of `$_SESSION['example']` on a site that is running in `WP_DEBUG` mode; will kick back an `E_NOTICE ` from PHP, since this is unique to certain visitors with a session and may not be present at all times. Thus, `$_SESSION['example']` is technically invalid, at least some of the time.
+
+I would suggest `@$_SESSION['example']` as the version salt. Or, even better: 
+```
+isset($_SESSION['example']) && !empty($_SESSION['example']) ? $_SESSION['example'] : ''
+```
+
+Another option would be to define the version salt inside `/wp-config.php` where you have more room to write clean code and build a version salt dynamically. Assign the result of whatever that routine does, to a PHP Constant that would then serve as your version salt.
+
+Example, inside `/wp-config.php`
+```
+if(isset($_SESSION['example']) && !empty($_SESSION['example']))
+    define('MY_VERSION_SALT', $_SESSION['example']);
+else define('MY_VERSION_SALT', ''); // Default value.
+```
+Your Quick Cache version salt would then become...
+```
+MY_VERSION_SALT
+```
