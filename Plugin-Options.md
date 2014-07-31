@@ -15,6 +15,8 @@ The following options can be found within Quick Cache by visiting **Dashboard â†
 - [URI Exclusion Patterns](#wiki-uri-exclusion-patterns)*
 - [HTTP Referrer Exclusion Patterns](#wiki-http-referrer-exclusion-patterns)*
 - [User-Agent Exclusion Patterns](#wiki-user-agent-exclusion-patterns)*
+- [Auto-Cache Engine](#wiki-auto-cache-engine)*
+- [HTML Compressor (Experimental)](#wiki-html-compressor-experimental)*
 - [GZIP Compression](#wiki-gzip-compression)
 - [MD5 Version Salt](#wiki-md5-version-salt)*
 - [Theme/Plugin Developers](#wiki-themeplugin-developers)
@@ -88,6 +90,20 @@ User-Agent Exclusion Patterns
 *This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
 
 ![user-agent-exclusion-patterns](https://f.cloud.github.com/assets/53005/2092109/9e7a0e90-8ea7-11e3-8d7a-2ed7fbc9399d.png)
+
+Auto-Cache Engine
+-----------------------------
+
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
+
+![2014-07-30_21-23-51](https://cloud.githubusercontent.com/assets/53005/3758921/935e3498-1852-11e4-80cc-bb8fde5b63f7.png)
+
+HTML Compressor (Experimental)
+-----------------------------
+
+*This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
+
+![2014-07-30_21-24-20](https://cloud.githubusercontent.com/assets/53005/3758922/99c87b5e-1852-11e4-833e-e7448312224f.png)
 
 GZIP Compression
 ----------------
