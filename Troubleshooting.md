@@ -52,3 +52,7 @@ With [Quick Cache Pro](http://websharks-inc.com/product/quick-cache/), you can s
 For more information about this feature, see the [Plugin Options Documentation](https://github.com/WebSharks/Quick-Cache/wiki/Plugin-Options#wiki-user-agent-exclusion-patterns).
 
 ![user-agent-exclusion-patterns](https://f.cloud.github.com/assets/53005/2092109/9e7a0e90-8ea7-11e3-8d7a-2ed7fbc9399d.png)
+
+## Auto-Cache Engine
+
+When enabled, the Auto-Cache Engine runs every 15 minutes via WP Cron. If the Auto-Cache Engine doesn't seem to be working, you can try manually initiating it by visiting `http://yoursite.com/?quick_cache__auto_cache_cron=yes`.
