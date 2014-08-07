@@ -4,7 +4,7 @@
 - [CloudFlare](#wiki-cloudflare)
 - [Nginx](#wiki-nginx)
 - [Mobile Themes](#wiki-mobile-themes)
-- [Auto-Cache Engine](#wiki-auto-cache-engine
+- [Auto-Cache Engine](#wiki-auto-cache-engine)
 
 ---
 
