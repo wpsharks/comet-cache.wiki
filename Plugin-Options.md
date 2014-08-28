@@ -18,7 +18,7 @@ The following options can be found within Quick Cache by visiting **Dashboard â†
 - [Auto-Cache Engine](#wiki-auto-cache-engine)*
 - [HTML Compressor (Experimental)](#wiki-html-compressor-experimental)*
 - [GZIP Compression](#wiki-gzip-compression)
-- [MD5 Version Salt](#wiki-md5-version-salt)*
+- [Dynamic Version Salt](#wiki-dynamic-version-salt)*
 - [Theme/Plugin Developers](#wiki-themeplugin-developers)
 - [Import/Export Options](#wiki-importexport-options)*
 
@@ -110,12 +110,13 @@ GZIP Compression
 
 ![gzip-compression](https://f.cloud.github.com/assets/53005/2092104/9e700fda-8ea7-11e3-8e6a-5d171d0b1944.png)
 
-MD5 Version Salt
+Dynamic Version Salt
 ----------------
 
 *This option is only available in [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/).*
 
-![md5-version-salt](https://f.cloud.github.com/assets/53005/2092107/9e71d39c-8ea7-11e3-9ec0-12ca72c96d46.png)
+![dynamic-version-salt](https://cloud.githubusercontent.com/assets/53005/4069845/7470491e-2e4f-11e4-9cc6-c4929a194166.png)
+
 
 Theme/Plugin Developers
 -----------------------
