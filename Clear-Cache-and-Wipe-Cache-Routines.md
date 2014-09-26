@@ -41,6 +41,8 @@ Wipe Cache routines automatically wipe out all cache files in the cache director
 
 # How to Disable Automatic Clear / Wipe Routines
 
+_Note: This is a [Quick Cache Pro](http://www.websharks-inc.com/product/quick-cache/) feature._
+
 If you're running a very large site with _many_ cache files, you may want manual control over when the cache is cleared or wiped. 
 
 You can disable the Clear and Wipe cache routines using an [MU-Plugin](http://codex.wordpress.org/Must_Use_Plugins). 
