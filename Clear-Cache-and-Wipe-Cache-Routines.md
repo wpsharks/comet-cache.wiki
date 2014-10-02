@@ -26,11 +26,9 @@ Clear Cache routines automatically clear all cache files for the current blog. B
 
 ## What are Wipe Cache Routines?
 
-Wipe Cache routines automatically wipe out all cache files in the cache directory. By default, this means everything inside the following directories:
+Wipe Cache routines automatically wipe out all cache files in the cache directory. By default, this means everything inside the following directory:
 
-- `wp-content/cache/quick-cache/cache/` (except for `.htaccess`, `qc-advanced-cache`, and `qc-auto-cache.log`)
-- `wp-content/cache/quick-cache/htmlc/private/` (except for `.htaccess`)
-- `wp-content/cache/quick-cache/htmlc/public/`
+- `wp-content/cache/quick-cache/`
 
 ### Events that automatically trigger a wipe cache routine
 
