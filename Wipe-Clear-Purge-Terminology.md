@@ -1,8 +1,6 @@
 - To "**wipe**", is to delete ALL files in the cache directory, for all hosts. This includes, but is not limited to, all systematic `qc-` prefixed files in the main `wp-content/cache/quick-cache/cache/qc-*` directory; and anything else for that matter. A full wipe of the cache can be performed by network admins on a MS network.
 
-  A manual wipe is not necessary (or available) for standard WP installs in the Quick Cache UI. Networks only.
-
-  That said, a full wipe is automatically performed by Quick Cache on both standard and network installs whenever QC options are changed, when the plugin is reactivated/upgraded; or when the plugin is deactivated and/or uninstalled. In the case of uninstalling, the entire QC base directory is removed also; i.e. `wp-content/cache/quick-cache`.
+  A manual wipe is not necessary (or available) for standard WP installs in the Quick Cache UI. Networks only. That said, a full wipe is automatically performed by Quick Cache on both standard and network installs whenever QC options are changed, when the plugin is reactivated/upgraded; or when the plugin is deactivated and/or uninstalled. In the case of uninstalling, the entire QC base directory is removed also; i.e. `wp-content/cache/quick-cache`.
 
 - To "**clear**", is to delete cache files (in whole, or in part), for the current host; _excluding_ systematic `qc-` prefixed files in the main `wp-content/cache/quick-cache/cache/qc-*` directory. There are two types of "clearing" that QC deals with.
 
