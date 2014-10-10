@@ -6,7 +6,9 @@
 
 ## Clear
 
-- To "**clear**", is to delete cache files (in whole, or in part), for the current host; _excluding_ systematic `qc-` prefixed files in the main `wp-content/cache/quick-cache/cache/qc-*` directory. There are two types of "clearing" that QC deals with.
+- To "**clear**", is to delete cache files (in whole, or in part), for the current host; _excluding_ systematic `qc-` prefixed files in the main `wp-content/cache/quick-cache/cache/qc-*` directory
+
+   There are two types of "clearing" that QC deals with:
 
 	1. **Manual Clearing** of the entire cache. This will clear all cache-related files (and directories containing them). A manual clearing of the cache will impact the _current host only_. Please note that host specificity is irrelevant on a standard WP install since there is just one host; i.e. a clearing of the cache will simply clear the cache for your site. On a MS network, host specificity _is_ important. The cache will be cleared for the current host only; i.e. whichever child blog's dashboard you are currently logged into whenever you perform a manual clearing of the cache.
 	
