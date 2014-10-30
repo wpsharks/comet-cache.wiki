@@ -10,10 +10,12 @@ _CDNs that require DNS changes (such as CloudFlare) are a bit different. These a
 
 Here's what it boils down to. You signup w/ a CDN of your choosing and create what's known as a Distribution (aka: Zone, or Pull Zone; depending on the CDN that you choose). You specify the source of this distribution as your domain name; i.e. the domain name that your installation of WordPress is running from. Upon creation, your CDN provides you with a host name for this Distribution (e.g. `d1v41qxxxie0l.cloudfront.net`). Finally, you give that CDN host name (provided by your CDN) to Quick Cache. Save your Quick Cache options and that's it! :-)
 
+_Note: if your CDN provides you with an option to enable "Query String Forwarding" or "Interpretation of Query Strings", please **do** enable this. Enabling this feature allows Quick Cache to handle cache invalidations for you automatically._
+
 ### Which Files are Served by the CDN?
 
 All static files on your site; everything. Of course, you have a lot of control over this too. Quick Cache exposes several configuration options that allow you to whitelist/blacklist certain file extensions and/or certain URIs. It's flexible enough that it can work with pretty much any combination of themes/plugins you like. In some cases you may need to add blacklist exclusions for certain plugins, but that should be a rare occurrence.
 
-### Here's a Screenshot of the Static CDN Filter panel in Quick Cache Pro
+### Screenshot of Static CDN Filters Panel
 
 ![2014-10-30_02-56-54](https://cloud.githubusercontent.com/assets/1563559/4842292/97db4060-6023-11e4-95aa-c5f82f500fec.png)
