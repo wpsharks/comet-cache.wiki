@@ -18,4 +18,4 @@ All static files on your site; everything. Of course, you have a lot of control 
 
 ### Screenshot of Static CDN Filters Panel
 
-![2014-10-30_02-56-54](https://cloud.githubusercontent.com/assets/1563559/4842292/97db4060-6023-11e4-95aa-c5f82f500fec.png)
+[![2014-10-30_02-56-54](https://cloud.githubusercontent.com/assets/1563559/4842292/97db4060-6023-11e4-95aa-c5f82f500fec.png)](https://cloud.githubusercontent.com/assets/1563559/4842292/97db4060-6023-11e4-95aa-c5f82f500fec.png)
