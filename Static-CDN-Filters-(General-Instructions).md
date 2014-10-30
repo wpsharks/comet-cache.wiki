@@ -18,7 +18,9 @@ _Note: if your CDN provides you with an option to enable "Query String Forwardin
 
 ### Which Files are Served by the CDN?
 
-All static files on your site; everything. Of course, you have a lot of control over this too. Quick Cache exposes several configuration options that allow you to whitelist/blacklist certain file extensions and/or certain URIs. It's flexible enough that it can work with pretty much any combination of themes/plugins you like. In some cases you may need to add blacklist exclusions for certain plugins, but that should be a rare occurrence.
+All static files on your site; everything. Of course, you have a lot of control over this too. Quick Cache exposes several configuration options that allow you to whitelist/blacklist certain file extensions and/or certain URIs.
+
+It's flexible enough that it can work with pretty much any combination of themes/plugins you like. In some cases you may need to add blacklist exclusions for certain plugins, but that should be a rare occurrence.
 
 ### Screenshot of Static CDN Filters Panel
 
