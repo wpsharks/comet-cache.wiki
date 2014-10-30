@@ -8,7 +8,9 @@ Nearly all of the most popular CDNs are supported. We recommend [MaxCDN](https:/
 
 _CDNs that require DNS changes (such as CloudFlare) are a bit different. These are generally more difficult to integrate w/ Quick Cache, since Quick Cache expects you to provide it with a host name (i.e. a host name provided by your CDN). CDNs such as CloudFlare expect you to change your DNS records in order to route traffic through their network first. It's not impossible to get this working w/ Quick Cache, but we find it's much easier to integrate Static CDN Filters with companies like MaxCDN or CloudFront. Very reasonable, very simple to setup._
 
-Here's what it boils down to. You signup w/ a CDN of your choosing and create what's known as a Distribution (aka: Zone, or Pull Zone; depending on the CDN that you choose). You specify the source of this distribution as your domain name; i.e. the domain name that your installation of WordPress is running from. Upon creation, your CDN provides you with a host name for this Distribution (e.g. `d1v41qxxxie0l.cloudfront.net`). Finally, you give that CDN host name (provided by your CDN) to Quick Cache. Save your Quick Cache options and that's it! :-)
+##### Here's what it boils down to...
+
+You signup w/ a CDN of your choosing and create what's known as a Distribution (aka: Zone, or Pull Zone; depending on the CDN that you choose). You specify the source of this distribution as your domain name; i.e. the domain name that your installation of WordPress is running from. Upon creation, your CDN provides you with a host name for this Distribution (e.g. `d1v41qxxxie0l.cloudfront.net`). Finally, you give that CDN host name (provided by your CDN) to Quick Cache. Save your Quick Cache options and that's it! :-)
 
 _Note: if your CDN provides you with an option to enable "Query String Forwarding" or "Interpretation of Query Strings", please **do** enable this. Enabling this feature allows Quick Cache to handle cache invalidations for you automatically._
 
