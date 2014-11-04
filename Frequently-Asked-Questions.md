@@ -1,6 +1,7 @@
 ## Table of Contents
 
-[Why is my cache directory empty?](https://github.com/WebSharks/Quick-Cache/wiki/Frequently-Asked-Questions#why-is-my-cache-directory-empty)
+- [Why is my cache directory empty?](https://github.com/WebSharks/Quick-Cache/wiki/Frequently-Asked-Questions#why-is-my-cache-directory-empty)
+- [Why doesn't Quick Cache eliminate render-blocking JavaScript and CSS in above-the-fold content?](https://github.com/websharks/quick-cache/wiki/Frequently-Asked-Questions#why-doesnt-quick-cache-eliminate-render-blocking-javascript-and-css-in-above-the-fold-content)
 
 ## Why is my cache directory empty?
 
