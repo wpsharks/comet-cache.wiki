@@ -24,3 +24,7 @@ Quick Cache automatically clears the cache when these events take place because 
 ### How can I prevent the cache from being cleared automatically?
 
 There is [a feature request](https://github.com/WebSharks/Quick-Cache/issues/23) currently open for a new option that would allow disabling the automatic clearing of the cache. If you'd like to see that option added to Quick Cache, I recommend posting a comment on the feature request. (Posting a comment there will also ensure that you receive updates when that feature is added and released.)
+
+## Why doesn't Quick Cache eliminate render-blocking JavaScript and CSS in above-the-fold content?
+
+Please see [this comment](https://github.com/websharks/quick-cache/issues/248#issuecomment-52529284) for the reason why Quick Cache does not move the location of JS/CSS.
