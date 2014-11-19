@@ -5,6 +5,7 @@
 - [Nginx](#wiki-nginx)
 - [Mobile Themes](#wiki-mobile-themes)
 - [Auto-Cache Engine](#wiki-auto-cache-engine)
+- [Quick Cache Pro Updater Not Working](#quick-cache-pro-updater-not-working)
 
 ---
 
@@ -57,3 +58,11 @@ For more information about this feature, see the [Plugin Options Documentation](
 ## Auto-Cache Engine
 
 When enabled, the Auto-Cache Engine runs every 15 minutes via WP Cron. If the Auto-Cache Engine doesn't seem to be working, you can try manually initiating it by visiting `http://yoursite.com/?quick_cache__auto_cache_cron=yes`.
+
+## Quick Cache Pro Updater Not Working
+
+If you're getting a 404 error when attempting to run the Quick Cache Pro Updater, you most likely have software on your server blocking the request to the WebSharks update server. The most common culprit is Apache's ModSecurity module.
+
+Please contact your web host with the following request, which should disable the particular ModSecurity rule that often causes issues with the Quick Cache Pro Updater:
+
+> I run a WordPress plugin called Quick Cache Pro and its updater requires that ModSecurity rule #340163 be whitelisted/disabled for my domain. Can you please whitelist/disable ModSecurity rule #340163?
