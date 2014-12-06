@@ -3,6 +3,7 @@
 - [Why is my cache directory empty?](https://github.com/WebSharks/Quick-Cache/wiki/Frequently-Asked-Questions#why-is-my-cache-directory-empty)
 - [Why doesn't Quick Cache eliminate render-blocking JavaScript and CSS in above-the-fold content?](https://github.com/websharks/quick-cache/wiki/Frequently-Asked-Questions#why-doesnt-quick-cache-eliminate-render-blocking-javascript-and-css-in-above-the-fold-content)
 - [How can I show dynamic content while caching the page?](https://github.com/websharks/quick-cache/wiki/Frequently-Asked-Questions#how-can-I-show-dynamic-content-while-caching-the-page)
+- [How can I exclude the Home Page from being cached?](https://github.com/websharks/quick-cache/wiki/Frequently-Asked-Questions#how-can-I-exclude-the-home-page-from-being-cached)
 
 ## Why is my cache directory empty?
 
@@ -42,3 +43,7 @@ There are two ways around this problem:
 1. Make sure that your dynamic plugin or widget is using JavaScript to dynamically update itself, using something like an AJAX call to the server. If JavaScript is used to update the dynamic content (a counter, for example), then even when the dynamic content is cached it will continue to update as expected. 
 
 2. Exclude the page with the dynamic content from being cached by Quick Cache. With [Quick Cache Pro](http://www.websharks-inc.com/r/quick-cache-pro-raam/) this can be done using the **URI Exclusion Patterns** feature. With Quick Cache Lite, you will need to write some PHP code in your `wp-config.php` file to dynamically detect the page with the dynamic content and then set `define(QUICK_CACHE_ALLOWED, FALSE);` to prevent Quick Cache from caching that particular page.
+
+## How can I exclude the Home Page from being cached?
+
+Please see [Issue #191](https://github.com/websharks/quick-cache/issues/191).
