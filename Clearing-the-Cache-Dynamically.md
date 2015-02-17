@@ -42,7 +42,7 @@ You'll want to change `5` to the ID of the Page/Post whose cache you'd like to c
 
 ## Clear the cache for a Logged-In User (when caching for Logged-In Users is enabled)
 
-To clear the cache for a specific user by passing the User ID, you can add the following to your theme's `functions.php` file, or to a [MU-Plugin](https://codex.wordpress.org/Must_Use_Plugins), to clear the cache for the current user:
+To clear the cache for a specific user by passing the User ID, you can add the following to your theme's `functions.php` file, or to a [MU-Plugin](https://codex.wordpress.org/Must_Use_Plugins), to clear the cache for the user with User ID `25`:
 
 ```php
 add_action( 'init', 'clear_user_cache_for_id_25', 10, 1 );
