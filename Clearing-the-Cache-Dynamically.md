@@ -39,3 +39,27 @@ function clear_cache_for_page_id_5( ) {
 ```
 
 You'll want to change `5` to the ID of the Page/Post whose cache you'd like to clear.
+
+## Clear the cache for a Logged-In User (when caching for Logged-In Users is enabled)
+
+To clear the cache for a specific user by passing the User ID, you can add the following to your theme's `functions.php` file, or to a [MU-Plugin](https://codex.wordpress.org/Must_Use_Plugins), to clear the cache for the current user:
+
+```php
+add_action( 'init', 'clear_user_cache_for_id_25', 10, 1 );
+
+function clear_user_cache_for_id_25( ) {
+	$GLOBALS['quick_cache']->auto_clear_user_cache(25);
+}
+```
+
+You'll want to change `25` to the User ID whose cache you'd like to clear.
+
+If you just want to clear the cache for the currently logged in user, you can use the following code instead (this uses `get_current_user_id()` to detect the User ID of the current user):
+
+```php
+add_action( 'init', 'clear_current_user_cache', 10, 1 );
+
+function clear_current_user_cache( ) {
+	$GLOBALS['quick_cache']->auto_clear_user_cache_cur();
+}
+```
