@@ -58,7 +58,7 @@ For more information about this feature, see the [Plugin Options Documentation](
 
 ## Auto-Cache Engine
 
-When enabled, the Auto-Cache Engine runs every 15 minutes via WP Cron. If the Auto-Cache Engine doesn't seem to be working, you can try manually initiating it by visiting `http://yoursite.com/?quick_cache__auto_cache_cron=yes`.
+When enabled, the Auto-Cache Engine runs every 15 minutes via WP Cron. If the Auto-Cache Engine doesn't seem to be working, you can try manually initiating it by visiting `http://yoursite.com/?zencache__auto_cache_cron=yes`.
 
 ## ZenCache Pro Updater Not Working
 
