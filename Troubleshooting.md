@@ -17,6 +17,7 @@ If you're having issues running ZenCache, a great first step is to verify that y
 - **CSS-JS-Booster** - CSS-JS-Booster uses `ob_gzhandler()`, which ZenCache is not compatible with. ZenCache is not compatible with output buffers that attempt to pre-compress HTML output.
 - **Mobble** - Mobble provides conditional functions for detecting a variety of mobile devices & tablets. However, since ZenCache generates caches using PHP Output Buffering, once a cache is generates no PHP functions on that page will be evaluated until the cache is regenerated. If you must use Mobble, you can exclude mobile User-Agents from being cached by ZenCache (see [Mobile Themes](#wiki-mobile-themes)).
 - **Plainview Activity Monitor** - We have had reports of this plugin possibly causing issues with the cache clearing every time the WordPress Dashboard is accessed. See [this issue](https://github.com/websharks/quick-cache/issues/393#issuecomment-68957833) for more details.
+- **Remove WPMU Dashboard Notification Nag** - When this plugin is active, the ZenCache plugin will fail to activate.
 
 ## CloudFlare
 
