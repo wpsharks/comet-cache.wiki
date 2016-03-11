@@ -1,1 +1,1 @@
-**NOTE:** This Wiki is not currently in active use. Please see the [Comet Cache Knowledge Base](https://cometcache.com/kb/).
+**NOTE:** This Wiki is not currently in active use. Please use the [Comet Cache Knowledge Base](https://cometcache.com/kb/).
