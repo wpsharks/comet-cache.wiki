@@ -30,7 +30,7 @@ There is [a feature request](https://github.com/WebSharks/Quick-Cache/issues/23)
 
 ## Why doesn't Quick Cache eliminate render-blocking JavaScript and CSS in above-the-fold content?
 
-Please see [this comment](https://github.com/websharks/quick-cache/issues/248#issuecomment-52529284) for the reason why Quick Cache does not move the location of JS/CSS.
+See [Why doesn’t Comet Cache “Eliminate Render Blocking” and move CSS/JS scripts into the footer?](https://cometcache.com/kb-article/why-doesnt-comet-cache-eliminate-render-blocking-and-move-cssjs-scripts-into-the-footer/)
 
 ## How can I show dynamic content while caching the page?
 
