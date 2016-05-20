@@ -16,6 +16,8 @@
 	
 	  _Note: Automatic cache clearing deals with files only (not directories). This is for speed/optimization. In short, it is not necessary for Comet Cache to remove directories too; it's just the files that really matter. If you would like to clear the entire cache (including directories), please do a manual clearing of the cache, which does remove directories also._
 
+          **Multisite Network with Domain Mapping:** When domain mapping is being used on a multisite network, the cache for all domains mapped to the blog is also cleared.
+
 ## Purge
 
 - To "**purge**", is to automatically delete any expired cache files for the current host (i.e. old/stale cache files, according to your configured cache expiration time). Purging (aka: garbage collecting) is always automatic; i.e. there is no UI functionality that allows you to purge the cache. 
