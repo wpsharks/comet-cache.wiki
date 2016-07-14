@@ -1,1 +1,1 @@
-Moved here: http://zencache.com/kb-article/clearing-the-cache-dynamically/
+Moved here: https://cometcache.com/kb-article/clearing-the-cache-dynamically/
