@@ -1,1 +1,1 @@
-Moved here: https://github.com/websharks/zencache-kb/issues/19
+Moved here: https://cometcache.com/kb-article/how-do-i-setup-static-cdn-filters-w-amazon-cloudfront
