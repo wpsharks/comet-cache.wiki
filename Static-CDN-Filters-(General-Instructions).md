@@ -1,1 +1,1 @@
-Moved here: https://github.com/websharks/zencache-kb/issues/20
+Moved here: https://cometcache.com/kb-article/introduction-to-static-cdn-filters/
