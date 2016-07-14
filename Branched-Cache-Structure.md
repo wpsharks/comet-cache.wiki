@@ -1,1 +1,1 @@
-Moved here: http://zencache.com/kb-article/what-is-the-branched-cache-structure/
+Moved here: https://cometcache.com/kb-article/what-is-the-branched-cache-structure/
