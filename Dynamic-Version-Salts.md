@@ -1,1 +1,1 @@
-Moved here: http://zencache.com/kb-article/introduction-to-dynamic-version-salts/
+Moved here: https://cometcache.com/kb-article/introduction-to-dynamic-version-salts/
